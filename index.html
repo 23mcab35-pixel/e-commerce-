@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>NeoShop - Online Shopping</title>
-
+<title>NeoShop</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -11,40 +10,26 @@
 
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
-  <a class="navbar-brand fw-bold">NeoShop</a>
+<!-- HEADER -->
+<nav class="navbar navbar-dark bg-primary px-4 sticky-top">
+  <span class="navbar-brand fw-bold">NeoShop</span>
 
-  <input class="form-control w-50 mx-3" placeholder="Search for products...">
+  <input class="form-control w-50" placeholder="Search for products">
 
   <a href="cart.html" class="btn btn-warning">Cart 🛒</a>
 </nav>
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 <div class="hero">
-  <h1 class="main-title">NeoShop</h1>
-  <p class="sub-title">Big Sale is Live 🔥 Up to 70% OFF</p>
+  <h1>Big Billion Deals 🔥</h1>
+  <p>Best prices. Best products.</p>
 </div>
 
-<!-- CATEGORIES -->
-<div class="container mt-5">
-  <h3 class="mb-4">Shop by Category</h3>
-
-  <div class="row text-center">
-
-    <div class="col-md-4">
-      <a href="products.html?category=mobiles" class="cat-card">📱 Mobiles</a>
-    </div>
-
-    <div class="col-md-4">
-      <a href="products.html?category=laptops" class="cat-card">💻 Laptops</a>
-    </div>
-
-    <div class="col-md-4">
-      <a href="products.html?category=fashion" class="cat-card">👕 Fashion</a>
-    </div>
-
-  </div>
+<!-- CATEGORY -->
+<div class="container mt-4 text-center">
+  <a href="products.html?category=mobiles" class="btn btn-outline-primary m-2">Mobiles</a>
+  <a href="products.html?category=laptops" class="btn btn-outline-primary m-2">Laptops</a>
+  <a href="products.html?category=fashion" class="btn btn-outline-primary m-2">Fashion</a>
 </div>
 
 </body>
